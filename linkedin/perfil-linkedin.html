@@ -1,0 +1,216 @@
+<title>LinkedIn Rogério Marinho</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>/* VOICE work: a practical guide he follows on the phone, step by step
+   IDEA the LinkedIn profile itself, previewed as it will look, then the edit screens in order
+   PICTURE the new profile header (cover, photo, name, headline) drawn large in the hero
+   COLOUR Marinho navy #0B3363 hero, white ground, brand blue #1A6BE0 for actions
+   TYPE Montserrat 800 (close to the logo lettering) + Inter
+   LAYOUT laptop: title across, preview 2/3 with before/after column 1/3; phone: stacked, steps in one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1322);--ink:light-dark(#14213a,#e6edf7);--mut:light-dark(#566278,#9fb0c8);--navy:#0B3363;--blue:light-dark(#1A6BE0,#5e9bff);--line:light-dark(#dbe3ef,#22324b);--soft:light-dark(#f2f6fc,#111e33);--card:light-dark(#ffffff,#0f1a2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Montserrat,Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+.hero{background:linear-gradient(160deg,#0B3363 0%,#071f40 100%);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.6rem);padding-bottom:2.8rem;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1180px;margin:0 auto}
+.hero h1{font-size:clamp(32px,4.4vw,48px);font-weight:800}
+.lead{color:#c6d4ea;font-size:17px;max-width:60ch;margin:.7rem 0 1.8rem}
+.top{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.pv{background:#fff;color:#191919;border-radius:14px;overflow:hidden;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.pv-capa{display:block;width:100%;aspect-ratio:4/1;object-fit:cover}
+.pv-b{position:relative;padding:0 24px 22px}
+.pv-foto{width:22%;max-width:150px;aspect-ratio:1;border-radius:50%;border:4px solid #fff;margin-top:-11%;display:block;background:#ddd}
+.pv-n{font:700 clamp(20px,2.4vw,26px)/1.2 Inter,sans-serif;margin:.5rem 0 .25rem}
+.pv-t{font-size:15px;line-height:1.45;margin:0 0 .4rem}
+.pv-e{font-size:14px;color:#666;margin:0}
+.ad{display:flex;flex-direction:column;gap:12px}
+.ad-r{border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:14px 16px}
+.ad-r p{margin:0;font-weight:600;line-height:1.35}
+.ad-r.now{background:#fff;color:#0B3363;border-color:#fff}
+.ad-k{display:block;font-size:13px;font-weight:600;color:#9fb6d8;margin-bottom:4px}
+.now .ad-k{color:#1A6BE0}
+.ad-s{font-weight:400!important;font-size:14px;opacity:.8;margin-top:4px!important}
+.ad-x{font-size:14px;line-height:1.5;color:#c6d4ea;margin:auto 0 0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band>*{max-width:1180px;margin-left:auto;margin-right:auto}
+.chk{background:var(--soft);border-radius:14px;padding:22px 24px;margin-bottom:44px}
+.chk h2{font-size:22px;margin-bottom:.6rem}
+.chk ol{margin:0;padding-left:1.2rem}.chk li{margin:.5rem 0}
+.sh{font-size:clamp(26px,3vw,34px);margin-bottom:1.4rem}
+.steps{list-style:none;margin:0;padding:0}
+.st{display:grid;grid-template-columns:48px minmax(0,1fr);gap:18px;padding:28px 0;border-top:1px solid var(--line)}
+.num{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;font:800 19px/44px Montserrat,sans-serif;text-align:center}
+.st h3{font-size:clamp(21px,2.4vw,26px);margin:8px 0 .7rem}
+.st p{margin:.5rem 0;max-width:72ch}
+.nota{font-size:15px;color:var(--mut)}
+.blk{border:1px solid var(--line);border-radius:12px;margin:14px 0;background:var(--card);overflow:hidden}
+.bh{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 12px 10px 16px;background:var(--soft);border-bottom:1px solid var(--line)}
+.bl{font-weight:600;font-size:15px}
+.cnt{font-size:13px;color:var(--mut);white-space:nowrap}
+.cp{margin-left:auto;min-height:40px;padding:0 18px;border:0;border-radius:999px;background:var(--blue);color:#fff;font:600 15px Inter,sans-serif;cursor:pointer}
+.cp:hover{filter:brightness(1.08)}.cp:active{transform:translateY(1px)}
+.cp:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 40%,transparent);outline-offset:2px}
+.cp.ok{background:#15803d}
+.tx{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 16px;font-size:15px;line-height:1.6;max-height:420px;overflow-y:auto;-webkit-user-select:text;user-select:text}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:10px 0 16px}
+.chips li{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 14px;font-size:15px}
+.capa{margin:16px 0 0}.capa img{display:block;width:100%;border-radius:10px;border:1px solid var(--line)}
+.pjs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.pj{padding-top:10px}
+.pa{font-size:14px;color:var(--mut);margin:.4rem 0 -.2rem!important}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
+.cols h4{font-size:17px;margin:14px 0 6px}
+.lst{margin:0;padding-left:1.1rem}.lst li{margin:.3rem 0}
+.fim{font:800 clamp(20px,2.4vw,26px)/1.2 Montserrat,sans-serif;color:var(--blue);border-top:1px solid var(--line);padding-top:28px;margin:8px 0 0}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.pjs,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.st{grid-template-columns:minmax(0,1fr);gap:4px}.num{width:38px;height:38px;line-height:38px;font-size:17px}.pv-b{padding:0 16px 18px}.chk{padding:18px}}
+</style>
+
+<header class="hero"><div class="in">
+<h1>Seu novo perfil no LinkedIn</h1>
+<p class="lead">De gerente regional a fundador e consultor estratégico. Tudo o que precisa ser trocado, na ordem certa, com os textos prontos para copiar.</p>
+<div class="top">
+ <div class="pv">
+  <img class="pv-capa" src="capa-linkedin.png" alt="">
+  <div class="pv-b"><img class="pv-foto" src="foto.png" alt="Foto de perfil de Rogério Marinho">
+   <p class="pv-n">Rogerio Marinho</p>
+   <p class="pv-t">Consultor Estratégico | Diretor de Operações sob demanda | Fundador da Marinho Gestão &amp; Resultados | Varejo, Supermercado, Atacado, Logística e Clínicas | Finanças, Perdas e Pessoas</p>
+   <p class="pv-e">Marinho Gestão & Resultados · Rio Branco, Acre, Brasil</p></div>
+ </div>
+ <div class="ad">
+  <div class="ad-r"><span class="ad-k">Hoje</span><p>Gerente Regional de Operações · Arasuper</p><p class="ad-s">Setor: alimentação e bebidas</p></div>
+  <div class="ad-r now"><span class="ad-k">Depois</span><p>Consultor Estratégico e Diretor de Operações sob demanda · Fundador da Marinho</p><p class="ad-s">Setor: consultoria empresarial</p></div>
+  <p class="ad-x">O LinkedIn encontra você pelas palavras do título, do cargo atual, do Sobre e das competências. Consultor, diretor, estratégico, varejo, supermercado, atacado, logística, clínicas, finanças e perdas aparecem nos quatro lugares.</p>
+ </div>
+</div></div></header>
+<main class="band">
+<section class="chk"><h2>Antes de publicar, três confirmações</h2>
+<ol>
+<li><b>Avise os clientes citados.</b> O texto nomeia o Grupo Simão, o Supermercado Kometa e a Clínica Núcleo. Uma mensagem curta ao Paulo Simão, à diretoria do Kometa e ao Dr. Marcos resolve. Se algum preferir não aparecer, troque o nome pela descrição, por exemplo “distribuidora com centro de distribuição e 8 lojas”.</li>
+<li><b>Confira dois números que vieram de você.</b> “A maior implantação da escala 5x2 do varejo do Acre” e “15 unidades atendidas” (8 lojas e o CD do Simão, 3 lojas do Kometa, 3 unidades da Núcleo). Se algum não estiver exato, ajuste antes de publicar.</li>
+<li><b>Data de início da Marinho.</b> O Simão é cliente desde 2024. Se nessa época havia exclusividade com a Arasuper, use 2026 como início.</li>
+</ol></section>
+<h2 class="sh">Passo a passo pelo celular</h2>
+<ol class="steps"><li class="st" id="passo-1"><div class="num">1</div><div class="sc"><h3>Encerre o cargo na Arasuper</h3>
+<p>No perfil, vá em <b>Experiência</b>, toque no lápis e abra <b>Gerente Regional de Operações</b>. Desmarque <b>Atualmente trabalho neste cargo</b>, coloque o mês de saída em 2026 e troque a descrição pelo texto abaixo. Antes de salvar, desligue <b>Compartilhar com a rede</b>.</p>
+<p>O aviso “Seu cargo atual é o de Gerente Regional na Arasuper?” deve ser fechado no X, sem confirmar. O cargo continua como gerente porque esse era o título real; a força está no que você entregou nele.</p>
+<div class="blk"><div class="bh"><span class="bl">Descrição da experiência</span><span class="cnt">1.395 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Primeiro Gerente Regional de Operações do Grupo A.C.D.A (bandeiras Arasuper, varejo, e Aramix, atacado), um dos 63 maiores grupos supermercadistas do Brasil pelo ranking Abras, com faturamento de R$ 1,5 bilhão por ano e mais de 3.500 colaboradores. Participei diretamente da construção do cargo: atribuições, rotina, indicadores e forma de cobrança das lojas.
+
+Respondi à diretoria pelo resultado operacional e financeiro de até 16 lojas de varejo e atacado no Acre e em Rondônia: vendas, margem, perdas, produtividade, padrão de loja e pessoas.
+
+Principais entregas:
+• Escala 5x2: responsável direto pelo projeto e pela implantação com mais de 3 mil colaboradores, a maior do varejo do Acre. Liderei também o estudo da escala 12x36.
+• Projeto com a Neogrid: liderança operacional que reduziu em 36,5% o índice de produtos sem giro e recuperou mais de R$ 4 milhões em vendas.
+• Campanhas comerciais com crescimento de até 60% no faturamento, em parceria com o time comercial.
+• Montagem e inauguração de lojas: layout, planograma, estrutura mercadológica, quadro e treinamento de equipe.
+• Prevenção de perdas: inventários, controle de validade, auditorias de 5S e checklist de fechamento.
+• Produtividade da reposição e dimensionamento de quadro sem aumento de pessoal.
+• Responsabilização dos gerentes, com indicadores por loja e reunião de resultado.
+• Formação de gerentes e líderes de loja.</div></div></div></li><li class="st" id="passo-2"><div class="num">2</div><div class="sc"><h3>Adicione a Marinho Gestão &amp; Resultados</h3>
+<p><b>Experiência</b> → <b>+</b> → <b>Adicionar cargo</b>. Tipo de emprego: <b>Autônomo</b>. Empresa: <b>Marinho Gestão & Resultados</b>. Início: o mês em que você começou a atender o Grupo Simão. Marque <b>Atualmente trabalho neste cargo</b>. Local: Rio Branco, Acre, modelo híbrido.</p>
+<p>Desta vez deixe <b>Compartilhar com a rede</b> ligado: seus contatos recebem o aviso da nova fase e isso gera visitas ao perfil nos dias seguintes.</p>
+<div class="blk"><div class="bh"><span class="bl">Cargo</span><span class="cnt">42 de 100 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Fundador e Diretor | Consultor Estratégico</div></div>
+<div class="blk"><div class="bh"><span class="bl">Descrição da experiência</span><span class="cnt">1.235 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Fundei a Marinho Gestão &amp; Resultados para levar a empresas em crescimento a gestão que aplicava em um grupo de R$ 1,5 bilhão por ano: operação, finanças e pessoas trabalhando juntas, com indicador, responsável e prazo.
+
+Grupo Simão (distribuidora com centro de distribuição e 8 lojas)
+• Estruturação logística do centro de distribuição: saída do controle manual para a operação com coletores e implantação do WMS
+• Mapa de produtividade, fluxo do CD, rotas e frota
+• Centros de custo, departamentalização e organograma
+• Fechamento da folha, quadro de pessoal, trade marketing e automação com inteligência artificial
+
+Supermercado Kometa (3 lojas)
+• Recuperação operacional, estrutura mercadológica e metas de venda por seção
+• Prevenção de perdas, rendimento de açougue, padaria e frente de caixa
+• Montagem da nova loja de 990 m² no formato mini-atacarejo: planograma, rotisseria e quadro
+
+Clínica Núcleo (3 unidades)
+• DRE gerencial, plano de contas e controladoria por unidade
+• Separação entre administrativo e financeiro, manual de funções e controle de estoque
+
+Método RM: diagnóstico com o Índice RM de Maturidade, 3 a 5 prioridades por ciclo, padrões e rotinas, um responsável por indicador e implantação em ciclos de 90 dias.</div></div>
+<p class="nota">Sem página da empresa no LinkedIn, a experiência aparece com um ícone cinza. Vale criar a página da Marinho pelo computador (menu <b>Para empresas</b> → <b>Criar uma página</b>) e subir o logo: o nome da consultoria passa a aparecer com a marca em todo o perfil.</p></div></li><li class="st" id="passo-3"><div class="num">3</div><div class="sc"><h3>Troque o título e a empresa atual</h3>
+<p>Toque no lápis ao lado da foto (<b>Editar introdução</b>). Cole o título abaixo. Em <b>Empresa/organização</b>, escolha Marinho Gestão & Resultados. Em <b>Setor</b>, troque “Serviços de alimentação e bebidas” por <b>Serviços de consultoria empresarial</b> ou o nome mais próximo da lista: é esse campo que coloca você nas buscas de recrutadores e empresas que procuram consultoria. Em <b>Formação acadêmica</b>, escolha o MBA.</p>
+<div class="blk"><div class="bh"><span class="bl">Título</span><span class="cnt">181 de 220 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Consultor Estratégico | Diretor de Operações sob demanda | Fundador da Marinho Gestão &amp; Resultados | Varejo, Supermercado, Atacado, Logística e Clínicas | Finanças, Perdas e Pessoas</div></div></div></li><li class="st" id="passo-4"><div class="num">4</div><div class="sc"><h3>Coloque a nova capa</h3>
+<p>Toque na capa → lápis → <b>Carregar foto</b> e escolha a imagem <b>capa-linkedin.png</b>, que enviei na conversa. Ela já está no tamanho que o LinkedIn pede (1584 × 396 pixels), então não use zoom nem recorte. A foto de perfil continua a mesma e não cobre nenhum texto da capa, nem no celular.</p>
+<figure class="capa"><img src="capa-linkedin.png" alt="Nova capa com o logo da Marinho Gestão & Resultados, a frase 'Gestão que sai do papel e aparece no resultado' e os números 20+ anos, 16 lojas, 3 mil+ colaboradores e R$ 4 mi+ em vendas recuperadas"></figure></div></li><li class="st" id="passo-5"><div class="num">5</div><div class="sc"><h3>Reescreva o Sobre e as competências</h3>
+<p>Na seção <b>Sobre</b>, toque no lápis, apague o texto antigo e cole o novo. As três primeiras linhas são as que aparecem antes do “ver mais”, por isso o texto abre pelo problema que você resolve, e não pelo currículo.</p>
+<div class="blk"><div class="bh"><span class="bl">Sobre</span><span class="cnt">2.272 de 2.600 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Empresas que crescem mais rápido do que seus processos sentem o mesmo problema: a venda sobe, mas a margem, o estoque e a equipe não acompanham. Meu trabalho é sentar ao lado do dono e da diretoria e transformar estratégia em resultado.
+
+Sou fundador da Marinho Gestão &amp; Resultados e atuo como consultor estratégico e diretor de operações sob demanda para supermercados, atacados, distribuidoras, centros de distribuição e clínicas.
+
+São mais de 20 anos de varejo alimentar, da loja à liderança executiva. No Grupo Arasuper/Aramix, um dos 63 maiores grupos supermercadistas do Brasil (ranking Abras), com faturamento de R$ 1,5 bilhão por ano e mais de 3.500 colaboradores, fui o primeiro Gerente Regional de Operações e construí a função do zero. Por cerca de 8 anos respondi pelo resultado de até 16 lojas de varejo e atacado no Acre e em Rondônia.
+
+Entregas que liderei:
+• Escala 5x2: responsável direto pelo projeto e pela implantação com mais de 3 mil colaboradores, a maior do varejo do Acre. Conduzi também o estudo da escala 12x36.
+• Produtos sem giro: liderança operacional do projeto com a Neogrid, com queda de 36,5% no índice e mais de R$ 4 milhões em vendas recuperadas.
+• Campanhas comerciais com crescimento de até 60% no faturamento.
+• Montagem e inauguração de lojas: layout, planograma, estrutura mercadológica, quadro e treinamento.
+• Prevenção de perdas, inventário, validade e padrão de loja.
+• Produtividade, dimensionamento de equipe e formação de gerentes.
+
+Como consultor, conduzi a estruturação logística do Grupo Simão: saída do controle manual para a operação com coletores, implantação do WMS, mapa de produtividade, centros de custo e departamentalização. Hoje atendo empresas que somam 15 unidades entre lojas, centro de distribuição e clínicas, com DRE gerencial, plano de contas, metas por seção, prevenção de perdas e inteligência artificial aplicada à gestão.
+
+Como trabalho: diagnóstico completo, 3 a 5 prioridades que mais pesam no resultado, padrão claro, um responsável por indicador e implantação acompanhada em ciclos de 90 dias.
+
+Administrador (CRA-AC 2070), contador e MBA em Contabilidade, Compliance e Direito Tributário. Cidadão Rio-Branquense.
+
+Gestão que sai do papel e aparece no resultado.
+rogerio@consultoriamarinho.com.br</div></div>
+<p>Em <b>Principais competências</b>, escolha estas cinco, nessa ordem:</p><ul class="chips"><li>Planejamento estratégico</li><li>Consultoria de gestão</li><li>Gestão de operações</li><li>Gestão financeira</li><li>Varejo</li></ul>
+<p>Depois, em <b>Competências</b> → <b>+</b>, adicione as demais (use o nome mais próximo que a lista do LinkedIn oferecer):</p><ul class="chips"><li>Supermercados</li><li>Prevenção de perdas</li><li>Gestão de estoques</li><li>Logística</li><li>Gestão de armazém (WMS)</li><li>Centro de distribuição</li><li>Demonstração de resultados (DRE)</li><li>Controladoria</li><li>Análise financeira</li><li>Gestão de custos</li><li>Estrutura mercadológica</li><li>Merchandising</li><li>Abertura de lojas</li><li>Gestão de pessoas</li><li>Liderança de equipes</li><li>Desenvolvimento de líderes</li><li>Dimensionamento de equipes</li><li>Melhoria de processos</li><li>Gestão de mudanças</li><li>Inteligência artificial</li></ul></div></li><li class="st" id="passo-6"><div class="num">6</div><div class="sc"><h3>Ative a página de serviços</h3>
+<p>Botão <b>Disponível para</b> → <b>Prestar serviços</b>. É isso que faz você aparecer quando alguém busca “consultoria” no LinkedIn, além de criar uma página de serviços com botão de contato. Escolha até 10 serviços (sugestões abaixo), marque Rio Branco e atendimento remoto, e cole a descrição.</p>
+<ul class="chips"><li>Consultoria de gestão</li><li>Consultoria empresarial</li><li>Planejamento estratégico</li><li>Consultoria financeira</li><li>Consultoria de operações</li><li>Logística</li><li>Gestão de mudanças</li><li>Treinamento em liderança</li><li>Consultoria de RH</li><li>Melhoria de processos</li></ul>
+<div class="blk"><div class="bh"><span class="bl">Descrição dos serviços</span><span class="cnt">382 de 500 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Consultoria estratégica para supermercados, atacados, distribuidoras e clínicas. Trabalho ao lado do dono: diagnóstico completo, plano de 90 dias com implantação acompanhada, diretoria de operações sob demanda, DRE e gestão financeira, logística e centro de distribuição, prevenção de perdas, escala 5x2 e formação de gerentes. Presencial no Acre e em Rondônia e também a distância.</div></div></div></li><li class="st" id="passo-7"><div class="num">7</div><div class="sc"><h3>Mostre os projetos</h3>
+<p><b>Adicionar seção</b> → <b>Projetos</b>. Cadastre cada um, com o mês de início, e use o campo <b>Associado a</b> para ligar o projeto à empresa. Quem abre seu perfil vê, em sequência, o que você fez na Arasuper e o que está fazendo como consultor.</p>
+<div class="pjs"><div class="pj"><p class="pa">Associar a: Grupo Arasuper/Aramix</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">57 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Implantação da escala 5x2 com mais de 3 mil colaboradores</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">252 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Responsável direto pelo projeto e pela implantação da escala 5x2, junto ao RH, com mais de 3 mil colaboradores: a maior implantação do varejo do Acre. Conduzi também o estudo da escala 12x36, com foco em atrair e manter talentos e sustentar a operação.</div></div></div><div class="pj"><p class="pa">Associar a: Grupo Arasuper/Aramix</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">42 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Redução de produtos sem giro com a Neogrid</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">166 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Liderança operacional do projeto que reduziu em 36,5% o índice de produtos sem giro e recuperou mais de R$ 4 milhões em vendas, com rotina de acompanhamento por loja.</div></div></div><div class="pj"><p class="pa">Associar a: Grupo Arasuper/Aramix</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">53 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Construção da função de Gerente Regional de Operações</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">203 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Primeiro profissional na função. Construí a estrutura do cargo: atribuições, rotina de acompanhamento das lojas, indicadores e forma de cobrança dos gerentes, deixando a função pronta para ser replicada.</div></div></div><div class="pj"><p class="pa">Associar a: Grupo Arasuper/Aramix</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">31 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Montagem e inauguração de lojas</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">162 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Participação na expansão do grupo no Acre e em Rondônia: layout, planograma, estrutura mercadológica, quadro de pessoal e treinamento das equipes das novas lojas.</div></div></div><div class="pj"><p class="pa">Associar a: Marinho Gestão &amp; Resultados · Grupo Simão</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">43 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Estruturação logística e implantação do WMS</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">168 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Saída do controle manual para a operação com coletores no centro de distribuição, implantação do WMS, revisão do fluxo, mapa de produtividade por função, rotas e frota.</div></div></div><div class="pj"><p class="pa">Associar a: Marinho Gestão &amp; Resultados · Grupo Simão</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">51 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Centros de custo, departamentalização e organograma</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">164 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Desenho dos centros de custo e da departamentalização da empresa, organograma e quadro de pessoal, para que cada área tenha responsável, despesa medida e indicador.</div></div></div><div class="pj"><p class="pa">Associar a: Marinho Gestão &amp; Resultados · Supermercado Kometa</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">35 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Nova loja no formato mini-atacarejo</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">171 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Montagem da loja de 990 m²: planograma, rotisseria, quadro de pessoal e checklist de inauguração, junto com estrutura mercadológica e metas de venda por seção para a rede.</div></div></div><div class="pj"><p class="pa">Associar a: Marinho Gestão &amp; Resultados · Clínica Núcleo</p><div class="blk"><div class="bh"><span class="bl">Nome do projeto</span><span class="cnt">49 de 200 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Controladoria e DRE gerencial para clínica médica</div></div><div class="blk"><div class="bh"><span class="bl">Descrição</span><span class="cnt">150 de 2.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Plano de contas, DRE gerencial por unidade, fluxo de caixa, separação entre administrativo e financeiro e manual de funções nas 3 unidades da clínica.</div></div></div></div></div></li><li class="st" id="passo-8"><div class="num">8</div><div class="sc"><h3>Formação, certificados e reconhecimentos</h3>
+<p>Confira o que já está no perfil e acrescente só o que faltar.</p>
+<div class="cols">
+<div><h4>Formação acadêmica</h4><ul class="lst"><li>MBA em Contabilidade, Compliance e Direito Tributário · Faculdade BSSP</li><li>Ciências Contábeis · U:VERSE, 2022</li><li>Administração · U:VERSE, 2021</li><li>Pós-graduação em Marketing</li><li>Pós-graduação em Gestão de Pessoas</li><li>IA Aplicada aos Negócios · PUC, em andamento</li></ul></div>
+<div><h4>Licenças e certificados</h4><ul class="lst"><li>Administrador · CRA-AC 2070</li><li>G10 Gestão de Supermercados · 120 horas, TCC nota 10</li></ul>
+<h4>Prêmios e reconhecimentos</h4><ul class="lst"><li>Título de Cidadão Rio-Branquense · Câmara Municipal de Rio Branco, dezembro de 2025 (Decreto Legislativo nº 60/2025)</li><li>Moção de Aplausos pelo Dia do Administrador</li><li>Voluntários da Administração · 60 anos da Administração, CRA-AC</li></ul></div>
+</div></div></li><li class="st" id="passo-9"><div class="num">9</div><div class="sc"><h3>Anuncie a nova fase e monte o Destaque</h3>
+<p>Publique o texto abaixo com uma foto sua em loja, centro de distribuição ou reunião. No mesmo dia, responda a todos os comentários: é o que faz o LinkedIn levar a publicação para mais gente.</p>
+<div class="blk"><div class="bh"><span class="bl">Publicação de anúncio</span><span class="cnt">1.167 de 3.000 caracteres</span><button type="button" class="cp">Copiar</button></div><div class="tx">Depois de mais de 20 anos no varejo alimentar, começo uma nova fase.
+
+Fundei a Marinho Gestão &amp; Resultados para trabalhar ao lado de donos e diretores de supermercados, atacados, distribuidoras e clínicas que cresceram mais rápido do que seus processos.
+
+O que levo dessa trajetória:
+• Fui o primeiro Gerente Regional de Operações do Grupo Arasuper/Aramix, um grupo de R$ 1,5 bilhão por ano, e construí essa função
+• Respondi pelo resultado de até 16 lojas no Acre e em Rondônia
+• Fui responsável pela implantação da escala 5x2 com mais de 3 mil colaboradores
+• Liderei a frente operacional do projeto que reduziu em 36,5% os produtos sem giro e recuperou mais de R$ 4 milhões em vendas
+
+Como consultor, conduzi a estruturação logística do Grupo Simão, da operação manual aos coletores e ao WMS, e hoje atendo empresas que somam 15 unidades entre lojas, centro de distribuição e clínicas.
+
+Agradeço ao Grupo Arasuper/Aramix pelos anos de aprendizado e a cada equipe com quem construí esses resultados.
+
+Se a sua empresa vende mais, mas não vê isso na margem, no estoque ou na equipe, vamos conversar.
+
+#varejo #supermercados #logistica #gestao #consultoria #escala5x2</div></div>
+<p>Depois, em <b>Adicionar seção</b> → <b>Destaque</b>, fixe três itens: esta publicação, o link da matéria do projeto com a Neogrid e a publicação do título de Cidadão Rio-Branquense.</p></div></li><li class="st" id="passo-10"><div class="num">10</div><div class="sc"><h3>Endereço, contato e recomendações</h3>
+<p><b>Informações de contato</b>: coloque rogerio@consultoriamarinho.com.br e o site, se já estiver no ar.</p>
+<p><b>Endereço do perfil</b>: engrenagem → <b>Visibilidade</b> → <b>Editar perfil público</b> → URL personalizada. Use linkedin.com/in/rogeriomarinho; se estiver ocupado, rogeriomarinho-consultor.</p>
+<p><b>Recomendações</b>: peça três, de quem decide. Um diretor da Arasuper, o Paulo Simão e alguém da diretoria do Kometa ou da Núcleo. Uma recomendação de dono vale mais do que qualquer texto que você escreva sobre si mesmo.</p>
+<p>Para terminar, abra seu perfil pelo navegador, sem estar logado, e veja como um cliente vai encontrá-lo.</p></div></li></ol>
+<p class="fim">Gestão que sai do papel e aparece no resultado.</p>
+</main>
+<script>{
+  const marcar = (b, t) => { b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = 'Copiar'; b.classList.remove('ok'); }, 1800); };
+  const reserva = (txt) => {
+    const a = document.createElement('textarea');
+    a.value = txt; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0';
+    document.body.appendChild(a); a.select(); a.setSelectionRange(0, txt.length);
+    let ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    a.remove(); return ok;
+  };
+  const selecionar = (el) => { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+  document.addEventListener('click', async (ev) => {
+    const b = ev.target.closest('.cp'); if (!b) return;
+    const el = b.closest('.blk').querySelector('.tx'); const txt = el.textContent;
+    try { await navigator.clipboard.writeText(txt); marcar(b, 'Copiado'); }
+    catch (e) { if (reserva(txt)) marcar(b, 'Copiado'); else { selecionar(el); b.textContent = 'Texto selecionado'; } }
+  });
+}
+</script>
