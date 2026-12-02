@@ -32,7 +32,7 @@ P.append(passo(3, "Troque o título e a empresa atual", f"""
 {bloco("Título", T.TITULO, 220)}"""))
 P.append(passo(4, "Coloque a nova capa", """
 <p>Toque na capa → lápis → <b>Carregar foto</b> e escolha a imagem <b>capa-linkedin.png</b>, que enviei na conversa. Ela já está no tamanho que o LinkedIn pede (1584 × 396 pixels), então não use zoom nem recorte. A foto de perfil continua a mesma e não cobre nenhum texto da capa, nem no celular.</p>
-<figure class="capa"><img src="capa-linkedin.png" alt="Nova capa com o logo da Marinho Gestão & Resultados, a frase 'Gestão que sai do papel e aparece no resultado' e os números 20+ anos, 16 lojas, 3 mil+ colaboradores e R$ 4 mi+ em vendas recuperadas"></figure>"""))
+<figure class="capa"><img src="capa-linkedin.png" alt="Nova capa com o logo da Marinho Gestão & Resultados, a frase 'Gestão que sai do papel e aparece no resultado' e os números 20+ anos de varejo, 16 lojas lideradas na gestão regional até 2026, 3 mil+ colaboradores na implantação da 5x2 e 15 unidades atendidas hoje pela consultoria"></figure>"""))
 P.append(passo(5, "Reescreva o Sobre e as competências", f"""
 <p>Na seção <b>Sobre</b>, toque no lápis, apague o texto antigo e cole o novo. As três primeiras linhas são as que aparecem antes do “ver mais”, por isso o texto abre pelo problema que você resolve, e não pelo currículo.</p>
 {bloco("Sobre", T.SOBRE, 2600)}
@@ -56,7 +56,7 @@ P.append(passo(8, "Formação, certificados e reconhecimentos", """
 P.append(passo(9, "Anuncie a nova fase e monte o Destaque", f"""
 <p>Publique o texto abaixo com uma foto sua em loja, centro de distribuição ou reunião. No mesmo dia, responda a todos os comentários: é o que faz o LinkedIn levar a publicação para mais gente.</p>
 {bloco("Publicação de anúncio", T.POST, 3000)}
-<p>Depois, em <b>Adicionar seção</b> → <b>Destaque</b>, fixe três itens: esta publicação, o link da matéria do projeto com a Neogrid e a publicação do título de Cidadão Rio-Branquense.</p>"""))
+<p>Depois, em <b>Adicionar seção</b> → <b>Destaque</b>, fixe esta publicação e a do título de Cidadão Rio-Branquense. Quando a Marinho tiver um material de apresentação em PDF, ele entra como terceiro item.</p>"""))
 P.append(passo(10, "Endereço, contato e recomendações", """
 <p><b>Informações de contato</b>: coloque rogerio@consultoriamarinho.com.br e o site, se já estiver no ar.</p>
 <p><b>Endereço do perfil</b>: engrenagem → <b>Visibilidade</b> → <b>Editar perfil público</b> → URL personalizada. Use linkedin.com/in/rogeriomarinho; se estiver ocupado, rogeriomarinho-consultor.</p>
@@ -85,7 +85,7 @@ body = f"""
 <section class="chk"><h2>Antes de publicar, três confirmações</h2>
 <ol>
 <li><b>Avise os clientes citados.</b> O texto nomeia o Grupo Simão, o Supermercado Kometa e a Clínica Núcleo. Uma mensagem curta ao Paulo Simão, à diretoria do Kometa e ao Dr. Marcos resolve. Se algum preferir não aparecer, troque o nome pela descrição, por exemplo “distribuidora com centro de distribuição e 8 lojas”.</li>
-<li><b>Confira dois números que vieram de você.</b> “A maior implantação da escala 5x2 do varejo do Acre” e “15 unidades atendidas” (8 lojas e o CD do Simão, 3 lojas do Kometa, 3 unidades da Núcleo). Se algum não estiver exato, ajuste antes de publicar.</li>
+<li><b>Confira dois números que vieram de você.</b> “A maior implantação da escala 5x2 do varejo do Acre” e “15 unidades atendidas” (as 8 lojas e o CD do Simão, as 3 lojas do Kometa e as 3 unidades da Núcleo). Se algum não estiver exato, ajuste antes de publicar.</li>
 <li><b>Data de início da Marinho.</b> O Simão é cliente desde 2024. Se nessa época havia exclusividade com a Arasuper, use 2026 como início.</li>
 </ol></section>
 <h2 class="sh">Passo a passo pelo celular</h2>
