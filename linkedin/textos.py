@@ -11,8 +11,8 @@ Sou fundador da Marinho Gestão & Resultados e atuo como consultor estratégico 
 São mais de 20 anos de varejo alimentar, da loja à liderança executiva. No Grupo Arasuper/Aramix, um dos 63 maiores grupos supermercadistas do Brasil (ranking Abras), com faturamento de R$ 1,5 bilhão por ano e mais de 3.500 colaboradores, fui o primeiro Gerente Regional de Operações e construí a função do zero. Por cerca de 8 anos respondi pelo resultado de até 16 lojas de varejo e atacado no Acre e em Rondônia.
 
 Entregas que liderei:
-• Escala 5x2: responsável direto pelo projeto e pela implantação com mais de 3 mil colaboradores, a maior do varejo do Acre. Conduzi também o estudo da escala 12x36.
-• Produtos sem giro: no projeto com a Neogrid, fui um dos líderes da execução nas lojas, em parceria com a diretoria comercial. O índice caiu 36,5%.
+• Escala 5x2: liderei o planejamento e a implantação com mais de 3 mil colaboradores, com apoio da gerência de RH e execução das lojas. Fomos a primeira empresa do varejo do Acre a implantar a 5x2. Conduzi também o estudo da escala 12x36.
+• Produtos sem giro: no projeto com a Neogrid, fui responsável pela execução nas lojas, liderando os gerentes em parceria com a diretoria comercial. O índice caiu 36,5%.
 • Campanhas comerciais com crescimento de até 60% no faturamento.
 • Montagem e inauguração de lojas: layout, planograma, estrutura mercadológica, quadro e treinamento.
 • Prevenção de perdas, inventário, validade e padrão de loja.
@@ -53,8 +53,8 @@ ARASUPER_DESC = """Primeiro Gerente Regional de Operações do Grupo A.C.D.A (ba
 Respondi à diretoria pelo resultado operacional e financeiro de até 16 lojas de varejo e atacado no Acre e em Rondônia: vendas, margem, perdas, produtividade, padrão de loja e pessoas.
 
 Principais entregas:
-• Escala 5x2: responsável direto pelo projeto e pela implantação com mais de 3 mil colaboradores, a maior do varejo do Acre. Liderei também o estudo da escala 12x36.
-• Projeto com a Neogrid: um dos líderes da execução nas lojas, em parceria com a diretoria comercial, com queda de 36,5% no índice de produtos sem giro.
+• Escala 5x2: liderei o planejamento e a implantação com mais de 3 mil colaboradores, com apoio da gerência de RH e execução das lojas. Fomos a primeira empresa do varejo do Acre a implantar a 5x2. Liderei também o estudo da escala 12x36.
+• Projeto com a Neogrid: responsável pela execução nas lojas, liderando os gerentes em parceria com a diretoria comercial, com queda de 36,5% no índice de produtos sem giro.
 • Campanhas comerciais com crescimento de até 60% no faturamento, em parceria com o time comercial.
 • Montagem e inauguração de lojas: layout, planograma, estrutura mercadológica, quadro e treinamento de equipe.
 • Prevenção de perdas: inventários, controle de validade, auditorias de 5S e checklist de fechamento.
@@ -81,10 +81,10 @@ COMPETENCIAS_MAIS = ["Supermercados", "Prevenção de perdas", "Gestão de estoq
                      "Gestão de mudanças", "Inteligência artificial"]
 
 PROJETOS = [
-    ("Implantação da escala 5x2 com mais de 3 mil colaboradores", "Grupo Arasuper/Aramix",
-     "Responsável direto pelo projeto e pela implantação da escala 5x2, junto ao RH, com mais de 3 mil colaboradores: a maior implantação do varejo do Acre. Conduzi também o estudo da escala 12x36, com foco em atrair e manter talentos e sustentar a operação."),
+    ("Planejamento e implantação da escala 5x2", "Grupo Arasuper/Aramix",
+     "Liderei o planejamento e a implantação da escala 5x2 com mais de 3 mil colaboradores, com apoio da gerência de RH e execução das lojas. Fomos a primeira empresa do varejo do Acre a implantar o modelo. Conduzi também o estudo da escala 12x36, com foco em atrair e manter talentos e sustentar a operação."),
     ("Redução de produtos sem giro com a Neogrid", "Grupo Arasuper/Aramix",
-     "Um dos líderes da execução do projeto nas lojas, em parceria com a diretoria comercial, com rotina de acompanhamento por loja: queda de 36,5% no índice de produtos sem giro."),
+     "Responsável pela execução nas lojas, liderando os gerentes em parceria com a diretoria comercial, com rotina de acompanhamento por loja: queda de 36,5% no índice de produtos sem giro."),
     ("Construção da função de Gerente Regional de Operações", "Grupo Arasuper/Aramix",
      "Primeiro profissional na função. Construí a estrutura do cargo: atribuições, rotina de acompanhamento das lojas, indicadores e forma de cobrança dos gerentes, deixando a função pronta para ser replicada."),
     ("Montagem e inauguração de lojas", "Grupo Arasuper/Aramix",
@@ -106,8 +106,8 @@ Fundei a Marinho Gestão & Resultados para trabalhar ao lado de donos e diretore
 O que levo dessa trajetória:
 • Fui o primeiro Gerente Regional de Operações do Grupo Arasuper/Aramix, um grupo de R$ 1,5 bilhão por ano, e construí essa função
 • Respondi pelo resultado de até 16 lojas no Acre e em Rondônia
-• Fui responsável pela implantação da escala 5x2 com mais de 3 mil colaboradores
-• Estive entre os líderes da execução, nas lojas, do projeto com a Neogrid que reduziu em 36,5% os produtos sem giro, em parceria com a diretoria comercial
+• Liderei o planejamento e a implantação da escala 5x2 com mais de 3 mil colaboradores: fomos a primeira empresa do varejo do Acre a implantar
+• Fui responsável pela execução nas lojas do projeto com a Neogrid, que reduziu em 36,5% os produtos sem giro, em parceria com a diretoria comercial
 
 Como consultor, conduzi a estruturação logística do Grupo Simão, da operação manual aos coletores e ao WMS, e hoje atendo empresas que somam 15 unidades entre lojas, centro de distribuição e clínicas.
 
